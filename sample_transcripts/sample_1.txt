@@ -1,0 +1,15 @@
+caller: Hello, this is John from Amazon customer service. We've been trying to reach you about a refund for an order that was never delivered.
+callee: Oh, I didn't receive an order? What's the order number?
+caller: Let me check on that. Ah yes, it's order number 1234567890. You were supposed to receive a package last week but it looks like it was lost in transit.
+callee: I don't remember ordering anything recently. Can you tell me what was in the package?
+caller: It was a electronics bundle worth $500. But don't worry, we're going to refund you the full amount plus an additional $100 for the inconvenience.
+callee: That sounds great! How do I get the refund?
+caller: We just need to verify some information to process the refund. Can you please confirm your bank account number and routing number so we can deposit the funds?
+callee: Wait, isn't that sensitive information? Why do you need that?
+caller: Oh, it's completely safe, I assure you. We just need it to verify your identity and ensure the refund goes to the right account.
+callee: I'm not comfortable giving out that information over the phone. Can't you just email me a form to fill out or something?
+caller: I understand your concerns, but this is a one-time courtesy refund. If you don't provide the information, we won't be able to process the refund.
+callee: Okay, let me think about it. Can you give me your supervisor's name and contact information so I can call back and verify everything?
+caller: Uh, my supervisor's name is... uh... Michael Johnson. But he's not available right now. You can try calling back tomorrow maybe.
+callee: Okay, I'll try calling back tomorrow then. Thanks for your help, John.
+caller: No problem at all! Just remember, you need to call back within 24 hours to get your refund.

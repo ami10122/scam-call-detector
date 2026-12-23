@@ -1,0 +1,10 @@
+caller: Hello, may I speak with Ruth Cohen please?
+callee: Yes, this is Ruth.
+caller: Hi Ruth, this is the secretary's office at Kupat Holim Meuhedet, Ramat Gan branch. I'm calling to confirm your appointment with Dr. Levy next Tuesday at ten thirty.
+callee: Next Tuesday... let me think. Yes, that should be fine.
+caller: Great. It's a routine checkup, so please bring your medication list if you have one updated.
+callee: Okay, I'll bring it. Is there anything else I need to do before?
+caller: No, just come fifteen minutes early for the paperwork. And if you need to cancel, just call us at least 24 hours before.
+callee: Understood. Thank you for reminding me.
+caller: Of course. Have a good week, Ruth.
+callee: You too, bye.

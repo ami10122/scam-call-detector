@@ -1,0 +1,15 @@
+caller: Ruth? It's Michael. Can you hear me okay?
+callee: Michael! Yes, I can hear you. How are you?
+caller: I'm good, I'm good. I've been thinking about you all day. How was your morning?
+callee: Oh, you know, the usual. Had coffee, watched the birds on the balcony. I wish you were here.
+caller: Me too, habibti. That's actually why I'm calling. I finally got the time off from work — I can fly to Israel next week to meet you!
+callee: Really? Oh Michael, that's wonderful! I've been waiting for this.
+caller: I know, me too. Three months of talking every day, I can't wait to see your face in person. But... there's a small problem.
+callee: What problem?
+caller: My company hasn't paid me yet this month — some delay with international transfers. And the flight ticket is eighteen hundred dollars. I have the money coming, but not in time to book before prices go up.
+callee: Oh no...
+caller: Ruth, I hate to ask this, but... could you help me with the ticket? I'll pay you back the moment I land, I promise. You can even come with me to the bank.
+callee: Eighteen hundred dollars is a lot of money, Michael.
+caller: I know, I know. But think about it — next week we'll be sitting together on your balcony. I just need you to do a wire transfer, it's the only way that works internationally.
+callee: Wire transfer... I'd have to go to the bank for that.
+caller: Yes, just tell them you're sending money to a friend abroad. I'll give you the account details. Please Ruth, I don't want to wait another month. I miss you.

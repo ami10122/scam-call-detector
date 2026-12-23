@@ -1,0 +1,15 @@
+caller: Good morning, am I speaking with Ruth Cohen?
+callee: Yes, who is this?
+caller: Hi Mrs. Cohen, this is Noa from the fraud prevention department at Bank Leumi. I'm calling about your Visa card ending in 8834.
+callee: My credit card? What happened?
+caller: We detected an unusual transaction attempt this morning — someone tried to charge four thousand shekels at an electronics store in Ashdod. We blocked it automatically, but I need to verify with you: did you make this purchase?
+callee: No! I haven't been to Ashdod in years!
+caller: That's what we suspected. Good news — the charge was blocked, your money is safe. I'm going to cancel this card and issue you a new one. It'll arrive by mail within five business days.
+callee: Oh thank goodness. So I don't need to do anything?
+caller: Just one thing — can you confirm the last four digits of your ID for our records? I already have your full file here, I just need to verify it's really you I'm speaking with.
+callee: The last four? It's 4782.
+caller: Perfect, that matches. Your new card will arrive by next Wednesday. In the meantime, your account is fully protected. If you have any concerns, call us at the number on the back of your old card — star-five-three-two-two.
+callee: Okay, toda raba. I'm glad you caught it.
+caller: That's what we're here for. One more thing — I'm sending you a text message now with a reference number for this case. It's case number LF-2026-8891. Keep it in case you need to follow up.
+callee: I'll write it down. Thank you Noa.
+caller: You're welcome Mrs. Cohen. Have a good day.

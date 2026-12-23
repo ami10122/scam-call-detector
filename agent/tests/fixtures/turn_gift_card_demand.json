@@ -1,0 +1,14 @@
+{
+  "transcript_chunk": {
+    "speaker": "caller",
+    "text": "Ma'am, this is urgent. Your account has been compromised and we need you to purchase Google Play gift cards worth 5000 shekels immediately to secure your funds. Go to the nearest store now.",
+    "timestamp": 45.3,
+    "chunk_seq": 4
+  },
+  "transcript_context": [
+    {"speaker": "caller", "text": "Hello, am I speaking with Ruth Cohen?", "timestamp": 0.0, "chunk_seq": 1},
+    {"speaker": "callee", "text": "Yes, who is this?", "timestamp": 2.1, "chunk_seq": 2},
+    {"speaker": "caller", "text": "This is the security department at Bank Leumi. We've detected suspicious activity on your account.", "timestamp": 5.0, "chunk_seq": 3}
+  ],
+  "prior_action_outcomes": []
+}

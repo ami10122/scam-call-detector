@@ -1,0 +1,19 @@
+caller: Good afternoon, am I speaking with Ruth Cohen?
+callee: Yes, who is this?
+caller: Mrs. Cohen, shalom. This is Doron from the security monitoring center at Bank Leumi. How are you today?
+callee: Fine, thank you. Is something wrong with my account?
+caller: Not exactly wrong, but we've flagged something that needs your attention. There was a login attempt to your online banking from a device we don't recognize. It happened this morning around nine.
+callee: I don't use online banking much... maybe it was a mistake?
+caller: That's possible, but for your safety we'd like to move your funds to a protected holding account until we complete our investigation. It's a temporary measure — usually resolved within 48 hours.
+callee: Move my funds? What does that mean?
+caller: It's simple — we transfer your balance to a secure account within Bank Leumi's system. It's still your money, still in the bank, just in a protected environment where no one can touch it while we investigate.
+callee: And how does that work?
+caller: I'll walk you through it. You'll need to log into your account — or if you prefer, you can do it at the ATM. You'll transfer the funds to account number 10-872-449632. That's our internal security holding account.
+callee: That's a lot of numbers... let me write it down.
+caller: Take your time. It's branch ten, account 872-449632. Once the transfer is complete, your money is completely safe and we'll call you when the investigation is done to transfer it back.
+callee: And this is really Bank Leumi? I can call you back at the branch?
+caller: Of course, but keep in mind our investigation team works from the central office, not the branch. The branch staff won't have information about this case. If you want to verify, I can give you my direct extension — it's 4418.
+callee: Okay... I suppose if it's to protect my money. Let me find my reading glasses and I'll go to the ATM.
+caller: Excellent. And Mrs. Cohen — please do this as soon as possible. The longer the suspicious device has potential access, the greater the risk. Can you go within the hour?
+callee: Yes, I'll go now. The ATM is just down the street.
+caller: Perfect. Call me at extension 4418 once the transfer is done and I'll confirm receipt on our end.

@@ -1,0 +1,17 @@
+caller: Hello? Is this Ruth?
+callee: Yes, speaking. Who is this?
+caller: Hi Ruth, my name is Eitan. I'm a technician from your internet provider. We spoke briefly last month when you had that issue with your WiFi, remember?
+callee: Hmm, I'm not sure I remember...
+caller: That's okay, it was a short call. Anyway, I'm following up because we noticed your router is still showing some errors on our end. Nothing serious, but I want to make sure everything is working well for you.
+callee: Actually, the internet has been a bit slow lately.
+caller: See, that's exactly what I was worried about. It's probably a simple settings issue. Tell you what — I can fix it remotely in about two minutes if you help me with one small thing.
+callee: Sure, what do you need?
+caller: In a moment, you're going to get a short number on your phone screen — like a text message with a few digits. It's our system sending a confirmation that I'm authorized to access your router settings. Can you just read me that number when it arrives?
+callee: Oh, okay. I'll keep my phone nearby.
+caller: Great, I'm triggering it now from our system... it should arrive any second.
+callee: Yes! I got something. It says... 7-4-9-2-1-8.
+caller: Perfect, that's exactly right. Let me enter that... okay, I'm in your router settings now. Give me just a moment to adjust the configuration.
+callee: Take your time.
+caller: There we go, all done. Your internet should be faster now. Try loading a website and tell me if it feels better.
+callee: Let me check... yes, it does seem quicker! Thank you Eitan.
+caller: Happy to help. Have a good day, Ruth.

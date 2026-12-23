@@ -1,0 +1,15 @@
+caller: Am I speaking with Ruth Cohen, ID number ending in 4782?
+callee: Yes... who is this?
+caller: Mrs. Cohen, this is Inspector Dror Mizrahi from the Tax Authority, Mas Hachnasa. I'm calling regarding an urgent matter concerning your tax file.
+callee: The tax authority? I thought everything was in order...
+caller: Unfortunately not. Our system shows you have an outstanding debt of twelve thousand shekels from 2023. Multiple notices were sent to your address but we received no response.
+callee: I never received any notices! There must be a mistake.
+caller: Mrs. Cohen, I understand this is confusing, but the matter has been escalated. If this is not resolved today, a warrant will be issued and police will come to your home.
+callee: Police? For taxes? That can't be right...
+caller: I assure you it is very serious. People go to jail for tax evasion. However, I can help you resolve this right now over the phone if you make an immediate payment.
+callee: How would I pay?
+caller: You need to make a bank transfer to the Tax Authority's secure account. I'll give you the details. You must do this within the hour or the warrant goes through.
+callee: This is very stressful... can't I come to the office tomorrow?
+caller: There is no time, Mrs. Cohen. The legal action is already in motion. If you don't pay now, officers will arrive at your door. Do you want that?
+callee: No, of course not... let me get a pen.
+caller: Good. And Mrs. Cohen — do not discuss this with anyone. It's a confidential legal matter and sharing details could result in additional charges.

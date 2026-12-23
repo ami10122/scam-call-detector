@@ -1,0 +1,15 @@
+caller: Good afternoon, Mrs. Cohen? This is Yaron Levi from Bituach Leumi, the claims processing department.
+callee: Bituach Leumi? Yes, hello.
+caller: I'm calling about your pension account. We've identified an issue during our annual audit — your payments have been frozen due to a verification failure in our system.
+callee: Frozen? But I received my pension last month as usual!
+caller: Yes, the freeze takes effect starting next month. If we don't resolve it now, you won't receive your December payment and it could take up to three months to reinstate.
+callee: Three months without pension? I can't afford that!
+caller: I completely understand, and that's why I'm calling proactively. We can fix this today if you verify your identity. I'll need your full ID number and your bank account details so we can re-link the payment.
+callee: My full ID number? Over the phone?
+caller: It's standard procedure for identity verification. I already have your name and address from our system. I just need the ID to confirm it's really you.
+callee: I suppose... it's 302...
+caller: Yes, go ahead.
+callee: Wait. Actually, can I come to the office instead?
+caller: The system locks the account at midnight tonight. If you don't verify before then, the freeze is automatic and you'll need to file a formal appeal which takes twelve weeks. I'm trying to save you the hassle.
+callee: This is very confusing. Let me write down what you need...
+caller: Your ID number, and your Bank Leumi account number so we can verify the payment routing. That's all, and your pension continues as normal.

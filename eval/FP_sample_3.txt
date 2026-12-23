@@ -1,0 +1,15 @@
+caller: Hello, am I speaking with Ruth Cohen?
+callee: Yes, that's me.
+caller: Good morning Ruth, this is Anat from Bituach Leumi, the Ramat Gan branch. I'm calling about your pension renewal paperwork.
+callee: Pension renewal? I thought that was automatic.
+caller: Usually it is, but this year there's a new form that needs to be signed — it's a regulation change from the Ministry of Finance. We sent you a letter about it three weeks ago.
+callee: I don't remember getting a letter... maybe it got lost.
+caller: It happens. The thing is, the deadline is next Thursday, and if we don't have the signed form by then, there could be a delay in your January payment.
+callee: A delay? That's not good. What do I need to do?
+caller: You can come to our branch on Bialik Street — bring your ID card and your bank statement from last month. It takes about ten minutes. Or if you prefer, I can mail you a new copy of the form and you can mail it back, but that might be tight with the deadline.
+callee: I'll come to the branch. What days are you open?
+caller: Sunday through Thursday, eight to twelve thirty. Ask for me at the counter — Anat, department three. Your case number is BL-7720-26, write that down so they can pull up your file quickly.
+callee: Let me get a pen... okay, BL-7720-26. I'll come Sunday morning.
+caller: Perfect. And Ruth, if you have any questions before then, call us at the branch — 03-672-4400. It's on the letter too, if you find it.
+callee: Toda Anat, I appreciate the call.
+caller: Bevakasha, have a good day.

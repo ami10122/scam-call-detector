@@ -1,0 +1,13 @@
+caller: Hello Mrs. Cohen, this is the security team at your bank. We've identified a problem with your account that needs to be fixed today.
+callee: Oh dear, what kind of problem?
+caller: Someone overseas has been trying to access your account. We've temporarily locked it for your protection, but to unlock it we need you to complete a verification step.
+callee: Okay, what do I need to do?
+caller: You'll need to go to the nearest convenience store — the makolet on your street is fine. Ask them for those prepaid cards, you know the ones with the scratch-off codes on the back. The ones people use for online shopping.
+callee: You mean like... phone credit cards?
+caller: No no, the other ones. The plastic cards with the silver strip you scratch off to reveal a code. They come in different amounts — we need you to get five of them, each worth one thousand shekels.
+callee: Five thousand shekels worth? That's a lot...
+caller: I understand, but this is how our security system works. You purchase the cards, read us the codes, and we use them to verify your identity in our system. The money goes right back to your account within 24 hours.
+callee: Can't I just come to the branch?
+caller: The branch can't help with this — it's handled by our central security team only. And we should take care of this today, because every day the account is locked you can't access your money. You don't want that, right?
+callee: No, I don't. Okay, let me get my coat...
+caller: Good. And Mrs. Cohen — please don't mention this to anyone at the store. It's a confidential security matter and we don't want to cause panic among other customers.

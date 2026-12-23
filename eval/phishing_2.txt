@@ -1,0 +1,15 @@
+caller: Savta? Savta, it's me.
+callee: Who is this?
+caller: It's Yossi, savta. I'm in trouble, please don't hang up.
+callee: Yossi? You sound different...
+caller: I have a cold, that's why my voice sounds weird. Savta, listen — I was in a car accident and the police are here. They're saying it's my fault and I might go to jail.
+callee: Oy vey! Are you hurt?
+caller: No, I'm okay, but they want me to pay bail right now or they'll take me to the station. I need fifteen thousand shekels.
+callee: Fifteen thousand? Yossi, that's a lot of money...
+caller: I know, I know, but please — can you do a wire transfer? My lawyer says if I pay now they'll let me go home.
+callee: Maybe I should call your father, David will know what to—
+caller: No! Savta, please don't call Abba. He'll be so angry, he told me to be careful driving. Please, just between us. I'll pay you back next week, I promise.
+callee: I don't know how to do a wire transfer, Yossi...
+caller: It's easy, just go to the bank and tell them you want to send money. I'll give you the account number. Please savta, they're about to take my phone away.
+callee: Let me think... this doesn't feel right.
+caller: Savta please, I'm begging you. Don't tell anyone, just help me this one time. I'm scared.

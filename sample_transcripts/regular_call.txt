@@ -1,0 +1,14 @@
+caller: Hi Mom, it's Yael. How are you doing today?
+protected: Yael! I'm so happy you called. I'm doing well, just had lunch.
+caller: That's great. Did you enjoy the chicken soup I made?
+protected: It was delicious, thank you sweetheart. I had it for dinner yesterday too.
+caller: I'm glad. Listen, are you free Sunday? I thought we could come over for a visit.
+protected: Of course! I'd love that. Should I prepare anything?
+caller: No no, we'll bring everything. Just rest. The kids miss you.
+protected: Oh I miss them too. Is little Ori walking yet?
+caller: Yes! He took his first steps last week. I'm sending you a video right now.
+protected: Wonderful! I can't wait to see him. What time Sunday?
+caller: We'll be there around noon. Does that work for you?
+protected: Perfect. I'll make sure I'm ready. Drive safely dear.
+caller: Always. Love you Mom. See you Sunday!
+protected: Love you too. Bye bye.

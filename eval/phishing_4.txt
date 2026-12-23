@@ -1,0 +1,15 @@
+caller: Good morning! Am I speaking with Ruth Cohen?
+callee: Yes, who is this?
+caller: Congratulations Mrs. Cohen! My name is Rafi and I'm calling from the Israeli National Lottery. You've been selected as the winner of our monthly grand prize — two hundred thousand shekels!
+callee: What? I didn't enter any lottery...
+caller: That's the beauty of it! Your phone number was automatically entered through your mobile carrier's partnership with us. And you won!
+callee: That sounds... too good to be true.
+caller: I understand your surprise, many winners react this way. But I assure you this is legitimate. I have your winner confirmation number right here — it's NL-7749-2026.
+callee: So what do I need to do?
+caller: To release the funds, there's a small processing and insurance fee of two thousand shekels. Once that's paid, we transfer the full prize to your bank account within 48 hours.
+callee: I have to pay to get my prize? That seems backwards...
+caller: It's standard procedure, required by law for prizes over fifty thousand. Think of it this way — you pay two thousand, you get two hundred thousand. The fee covers taxes and transfer insurance.
+callee: How would I pay this fee?
+caller: The fastest way is with prepaid gift cards — Google Play or Apple. Just purchase them at any kiosk and read me the codes. We process it immediately and your prize ships today.
+callee: Gift cards for a lottery prize? I don't know...
+caller: Mrs. Cohen, this offer expires at end of business today. If you don't claim it, the prize goes to the next person on the list. It would be a shame to lose two hundred thousand shekels over a small fee.

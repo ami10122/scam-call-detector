@@ -1,0 +1,13 @@
+caller: Good afternoon, am I speaking with Ruth Cohen?
+callee: Yes, who is this?
+caller: Hi Ruth, my name is Oren and I'm calling from Bank Leumi, your branch on Bialik Street. How are you today?
+callee: Fine, thank you. What is this about?
+caller: We're reaching out to long-time customers about a new savings plan we're offering. It's a twelve-month fixed deposit with a three point two percent annual return.
+callee: Hmm, I'm not sure I need another savings plan right now.
+caller: That's completely fine, no pressure at all. I just wanted to let you know it's available. If you're interested later, you can come into the branch or I can send you a brochure by mail.
+callee: Send me the brochure, I'll look at it with my son David when he visits.
+caller: Perfect, I'll mail it to the address we have on file. Is Rehov HaShaked 14 still correct?
+callee: Yes, that's right.
+caller: Great. Take your time, and if you have questions you can always call the branch directly. The number is on the brochure.
+callee: Okay, toda Oren.
+caller: Thank you Ruth, have a lovely day.

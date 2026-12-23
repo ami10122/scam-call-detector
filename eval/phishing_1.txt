@@ -1,0 +1,13 @@
+caller: Hello ma'am, this is the technical support department from Microsoft. Am I speaking with the owner of this computer?
+callee: Um, yes? I have a computer, what's wrong?
+caller: We've detected that your computer has been sending error reports to our server. It appears you have a serious virus infection that is stealing your personal data as we speak.
+callee: Oh no, really? I don't know much about computers...
+caller: Don't worry, I'm here to help you. But we need to act quickly before the virus spreads to your banking applications. Can you please turn on your computer?
+callee: It's already on, I was reading the news.
+caller: Good. Now I need you to download a program called TeamViewer so I can connect to your computer and remove the virus remotely.
+callee: TeamViewer? I've never heard of that. Is it safe?
+caller: Absolutely, it's a professional tool we use every day. Just go to teamviewer dot com and click the green download button.
+callee: I'm not sure... my grandson told me never to let strangers access my computer.
+caller: Ma'am, I understand, but every minute we wait the virus is copying your passwords and bank details. Do you want hackers to empty your account? I'm from Microsoft, you can trust us.
+callee: Well... okay, let me try to find the website.
+caller: Excellent. Once you install it, read me the ID number and password that appears on screen. I'll connect and fix everything in ten minutes.

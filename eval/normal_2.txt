@@ -1,0 +1,10 @@
+caller: Hello, am I speaking with Ruth Cohen?
+callee: Yes, speaking.
+caller: Hi Ruth, this is Sigal from Super-Pharm on Herzl Street. I'm calling to let you know your prescription is ready for pickup.
+callee: Oh, the blood pressure medication?
+caller: Yes, the Amlodipine. Dr. Shapiro sent it over yesterday and it's been prepared.
+callee: Okay, good. Can I come tomorrow morning?
+caller: Of course, we're open from eight. It'll be waiting at the pharmacy counter, just bring your Kupat Holim card.
+callee: Beseder, toda raba Sigal.
+caller: Bevakasha. Have a good day!
+callee: You too, bye bye.

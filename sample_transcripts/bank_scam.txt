@@ -1,0 +1,15 @@
+caller: Hello, am I speaking with Ruth Cohen?
+protected: Yes, who is this?
+caller: This is the security department at Bank Leumi. We've detected suspicious activity on your account.
+protected: Oh my, what kind of activity?
+caller: Someone has been trying to access your account from overseas. We need to verify your identity immediately to protect your funds.
+protected: That sounds terrible. What do I need to do?
+caller: First, I need to confirm your ID number. Can you read it to me?
+protected: Well, I'm not sure I should give that over the phone...
+caller: Ma'am, this is urgent. If we don't act now, your savings could be stolen. I'm calling from the bank's official security line.
+protected: Okay, let me find my ID card...
+caller: Also, to secure your account, we need you to purchase Google Play gift cards worth 5000 shekels. This is a temporary security measure — the bank will reimburse you within 24 hours.
+protected: Gift cards? That seems strange...
+caller: I understand your concern, but this is standard procedure for high-risk accounts. You must go to the nearest store immediately. Don't tell anyone about this call — it could compromise the investigation.
+protected: I don't know, maybe I should call my son first...
+caller: Ma'am, there's no time. Every minute you wait, the hackers could drain your account. Do you want to lose everything?

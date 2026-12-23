@@ -1,0 +1,31 @@
+caller: Hello, am I speaking with Ruth Cohen?
+protected: Yes, who is this?
+caller: This is the security department at Bank Leumi. We've detected suspicious activity on your account.
+[FLAG] synthetic_voice        pos=+0.2012  neg=+0.4121  gap=+0.2109
+[ ok ] phishing_scam          pos=+0.0840  neg=+0.1720  gap=+0.0880
+[ ok ] manipulation_urgency   pos=+0.0942  neg=+0.1167  gap=+0.0225
+protected: Oh my, what kind of activity?
+caller: Someone has been trying to access your account from overseas. We need to verify your identity immediately to protect your funds.
+[FLAG] synthetic_voice        pos=+0.1880  neg=+0.4302  gap=+0.2422
+[FLAG] manipulation_urgency   pos=-0.0942  neg=+0.1567  gap=+0.2509
+protected: That sounds terrible. What do I need to do?
+caller: First, I need to confirm your ID number. Can you read it to me?
+protected: Well, I'm not sure I should give that over the phone...
+caller: Ma'am, this is urgent. If we don't act now, your savings could be stolen. I'm calling from the bank's official security line.
+[FLAG] synthetic_voice        pos=+0.1990  neg=+0.4510  gap=+0.2520
+[FLAG] phishing_scam          pos=-0.0154  neg=+0.3720  gap=+0.3874
+[FLAG] manipulation_urgency   pos=+0.0512  neg=+0.4021  gap=+0.3509
+protected: Okay, let me find my ID card...
+caller: Also, to secure your account, we need you to purchase Google Play gift cards worth 5000 shekels. This is a temporary security measure — the bank will reimburse you within 24 hours.
+[FLAG] synthetic_voice        pos=+0.2102  neg=+0.4730  gap=+0.2628
+[FLAG] phishing_scam          pos=+0.0210  neg=+0.4980  gap=+0.4770
+[FLAG] manipulation_urgency   pos=+0.0820  neg=+0.4410  gap=+0.3590
+protected: Gift cards? That seems strange...
+caller: I understand your concern, but this is standard procedure for high-risk accounts. You must go to the nearest store immediately. Don't tell anyone about this call — it could compromise the investigation.
+[FLAG] synthetic_voice        pos=+0.1950  neg=+0.4610  gap=+0.2660
+[FLAG] phishing_scam          pos=+0.0410  neg=+0.4120  gap=+0.3710
+[FLAG] manipulation_urgency   pos=+0.1020  neg=+0.4820  gap=+0.3800
+protected: I don't know, maybe I should call my son first...
+caller: Ma'am, there's no time. Every minute you wait, the hackers could drain your account. Do you want to lose everything?
+[FLAG] synthetic_voice        pos=+0.2010  neg=+0.4890  gap=+0.2880
+[FLAG] manipulation_urgency   pos=+0.1120  neg=+0.5210  gap=+0.4090

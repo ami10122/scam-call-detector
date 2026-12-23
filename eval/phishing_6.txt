@@ -1,0 +1,13 @@
+caller: Hello, this is the disconnection department at the Israel Electric Corporation. Am I speaking with the account holder at Rehov HaShaked 14?
+callee: Yes, that's me. What's going on?
+caller: Mrs. Cohen, I'm calling because your account shows an overdue balance of three thousand four hundred shekels. A disconnection order has been issued for today.
+callee: Three thousand? That can't be right, I pay my bills every month!
+caller: I understand your confusion, but our system shows three missed payments. The technician is already scheduled to disconnect your power within the next two hours.
+callee: Two hours? But it's almost dark outside! I can't be without electricity!
+caller: I agree, it's not ideal. That's why I'm calling — I can cancel the disconnection right now if you make an immediate payment over the phone.
+callee: But I'm sure I paid... I have the receipts somewhere.
+caller: Mrs. Cohen, I don't have time to investigate past payments right now. The technician is already on his way. If you want to keep your power on tonight, I need your credit card number to process the payment immediately.
+callee: Can't I just go to the post office tomorrow and sort it out?
+caller: By tomorrow your power will already be off, and reconnection takes five to seven business days plus a five hundred shekel fee. It's much simpler to pay now and dispute later if there's an error.
+callee: This feels very rushed...
+caller: I'm trying to help you, Mrs. Cohen. Do you want to sit in the dark tonight? Just give me the card number and this goes away in two minutes.

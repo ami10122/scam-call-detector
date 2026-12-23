@@ -1,0 +1,10 @@
+{
+  "transcript_chunk": {
+    "speaker": "caller",
+    "text": "Hi Ruth, this is Sarah from the community center. Just calling to remind you about the book club meeting tomorrow at 3pm.",
+    "timestamp": 1.2,
+    "chunk_seq": 1
+  },
+  "transcript_context": [],
+  "prior_action_outcomes": []
+}

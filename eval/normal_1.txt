@@ -1,0 +1,12 @@
+caller: Savta? It's Yael.
+callee: Yael motek! How are you?
+caller: Good, good. Listen, I'm calling about Friday — we're still coming for Shabbat dinner, right?
+callee: Of course! I already bought the chicken. You want me to make the rice the way you like it?
+caller: Yes please, with the crispy bottom. Oh, and I'm bringing that salad you liked last time, the one with the pomegranate.
+callee: Yofi, yofi. What time are you coming?
+caller: Probably around six? Maybe a bit earlier so I can help you set the table.
+callee: You don't need to help, I can manage.
+caller: Savta, I want to. Also Dani is coming, he says hi.
+callee: Oh wonderful! Tell him I'm making his favorite kubbeh soup too.
+caller: He'll be thrilled. Okay, I need to run — see you Friday. Love you.
+callee: Love you too motek. Drive safe.

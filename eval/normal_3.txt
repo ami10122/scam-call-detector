@@ -1,0 +1,12 @@
+caller: Ruth? It's Miriam from next door.
+callee: Miriam! How are you?
+caller: Fine, fine. Listen, I have a favor to ask. Me and Shlomo are going to Eilat for a few days, leaving Thursday.
+callee: Oh how nice! A little vacation.
+caller: Yes, we need it. Anyway, could you maybe water my plants on the balcony? Just once on Friday, once on Sunday?
+callee: Of course, no problem at all. The ones in the big pots?
+caller: Yes, and the herbs too — the basil and mint. Just a good splash each time, they dry out fast in this heat.
+callee: I'll take care of it, don't worry.
+caller: You're an angel. I'll leave the key under the mat like last time.
+callee: Beseder. Enjoy Eilat, give my regards to Shlomo.
+caller: Toda Ruth, I owe you. I'll bring you back something nice.
+callee: Just come back rested, that's enough. Yalla, bye.

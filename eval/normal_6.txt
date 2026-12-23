@@ -1,0 +1,11 @@
+caller: Hello Ruth, this is Tamar from the community center on Ben Gurion.
+callee: Oh hello Tamar, how are you?
+caller: Good, toda. I'm calling because we have a lecture this Thursday at four — Professor Golan is talking about the history of Jaffa. I remembered you enjoyed the last one about the Galilee.
+callee: Oh that does sound interesting. What time did you say?
+caller: Four o'clock, in the main hall. There's coffee and cake after, as usual.
+callee: Let me check... Thursday I think I'm free. Yes, I'll come.
+caller: Wonderful! Should I save you a seat near the front? I know you prefer it.
+callee: Yes please, my hearing isn't what it used to be. Will Dvora be there?
+caller: I think so, I called her yesterday and she said she'd try. I'll save two seats just in case.
+callee: Perfect. Thank you Tamar, see you Thursday.
+caller: See you then! Bye bye.

@@ -1,0 +1,12 @@
+caller: Shalom, Ruth? This is Avi the plumber.
+callee: Avi! Yes, hello.
+caller: Listen, about your kitchen faucet — I can come tomorrow morning around ten. Does that work for you?
+callee: Tomorrow at ten... yes, that's fine. I'll be home.
+caller: Good. It's the dripping one, right? The handle that's hard to turn?
+callee: Yes, exactly. It's been getting worse, now it drips all night.
+caller: Probably needs a new cartridge. I'll bring a few sizes just in case. Should be a quick job, maybe half an hour.
+callee: Oh good. How much will it cost, more or less?
+caller: The part is maybe eighty, ninety shekels, plus the labor — let's say two hundred total, give or take.
+callee: Beseder, that's reasonable. I'll have cash ready.
+caller: Perfect. See you tomorrow at ten then. If anything changes I'll call.
+callee: Toda Avi, see you tomorrow.

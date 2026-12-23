@@ -1,0 +1,18 @@
+caller: Hi Ruth, it's David. How are you doing today?
+callee: David! I'm good, sweetheart. How are the kids?
+caller: They're great, thanks. Listen, I wanted to remind you about the appointment at Bank Leumi tomorrow at 10.
+callee: Oh right, the savings account thing. I almost forgot.
+caller: Yeah, they said they need you to come in person to sign the new deposit form. I can drive you if you want.
+callee: That would be lovely. Do I need to bring anything?
+caller: Just your ID card and the account statement they mailed you last week. The one with the interest rate changes.
+callee: I saw that letter. The rate went down again, didn't it?
+caller: Yeah, from 3.2 to 2.8 percent. That's why we talked about maybe moving some to the savings plan instead.
+callee: Your father always said not to move money around too much.
+caller: I know, but we can just ask them about the options. No pressure to decide anything tomorrow.
+callee: Okay, that sounds reasonable. What time will you pick me up?
+caller: I'll be there at 9:30. We can grab coffee on the way.
+callee: Wonderful. Oh, and can you remind me to pay the Visa Cal bill? It's due on Thursday.
+caller: Sure, I'll remind you. It's the automatic payment though, right? It should go through on its own.
+callee: You're right, I forgot we set that up. Okay, see you tomorrow then.
+caller: See you tomorrow, Mom. Love you.
+callee: Love you too, sweetheart.

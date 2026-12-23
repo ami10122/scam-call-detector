@@ -1,0 +1,46 @@
+{
+  "call_context": {
+    "phone_number": "+972501234567",
+    "phone_number_class": "unknown",
+    "protected_person": {
+      "name": "Ruth Cohen",
+      "age": 78,
+      "preferred_language": "he"
+    },
+    "family_contacts": [
+      {
+        "contact_id": "fam_1",
+        "name": "David Cohen",
+        "phone": "+972509876543",
+        "can_call": true,
+        "can_whatsapp": true
+      },
+      {
+        "contact_id": "fam_2",
+        "name": "Yossi Cohen",
+        "phone": "+972508765432",
+        "can_call": true,
+        "can_whatsapp": true
+      }
+    ],
+    "known_banks": ["Bank Leumi"],
+    "known_credit_cards": ["Visa Cal"],
+    "known_insurers": ["Bituach Leumi"],
+    "known_telecoms": ["Partner"]
+  },
+  "policy": {
+    "policy_version": "1",
+    "sensitivity": "balanced",
+    "tools": {
+      "send_phone_popup": { "min_level": "suspicious", "confirm": "auto" },
+      "play_call_voice_alert": { "min_level": "high_risk", "confirm": "auto" },
+      "alert_family_whatsapp": { "min_level": "high_risk", "confirm": "auto", "min_confidence": 0.6 },
+      "call_family_member": { "min_level": "critical", "confirm": "gate" }
+    },
+    "quiet_hours": { "enabled": false },
+    "rate_limits": {
+      "call_family_member": { "max_per_call": 1 },
+      "alert_family_whatsapp": { "min_seconds_between": 120 }
+    }
+  }
+}

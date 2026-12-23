@@ -1,0 +1,16 @@
+caller: Savta! It's me, Yossi.
+callee: Yossi! Motek, how are you?
+caller: Good, good. Listen, I need to ask you something. You know I started the new semester, right?
+callee: Yes, computer science. Your father told me. How is it going?
+caller: It's great, but the textbooks are killing me. There's one for the algorithms course that costs like five hundred shekels and I'm short this month.
+callee: Five hundred for one book? That's robbery.
+caller: Tell me about it. Anyway, could you maybe lend me the money? I'll pay you back when I get my stipend next month. Abba knows about it, you can ask him.
+callee: Of course motek, you don't even need to ask. How should I send it?
+caller: Can you do a transfer through the bank app? I'll send you my account number on WhatsApp.
+callee: The app... you know I'm not so good with that. Maybe I'll just go to the branch tomorrow.
+caller: That works too. Or I can come over this weekend and you can just give me cash? I wanted to visit anyway, I miss your cooking.
+callee: Come Friday! I'll make macaroni hamin, the one you like.
+caller: Deal. So don't worry about the transfer then, I'll just come get it. Thanks savta, you're the best.
+callee: Anything for you, Yossi'le. Tell your father to call me, he hasn't called since Tuesday.
+caller: I'll tell him. Love you, bye!
+callee: Love you too, bye bye.
