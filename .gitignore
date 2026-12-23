@@ -7,3 +7,7 @@ dist/
 *.egg-info/
 .pytest_cache/
 .backend-port
+
+# IDE and tool settings
+.idea/
+.claude/
