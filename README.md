@@ -2,7 +2,7 @@
 
 A guardian agent that listens to a phone call as it happens, spots scam attempts, and protects elderly users: it warns them during the call and alerts a family member when the risk gets high.
 
-Built by a team of four at the HUJI Hackathon 2026. This repository is my personal copy of the project, which I continue to develop on my own. The original hackathon version is marked with the tag [`hackathon-version`](../../tree/hackathon-version).
+Built by a team of four at the HUJI Hackathon 2026. This repository is my personal copy of the project, which I continue to develop on my own. The original hackathon version is kept unchanged on the branch [`hackathon-version`](../../tree/hackathon-version).
 
 ## How it works
 
